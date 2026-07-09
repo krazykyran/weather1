@@ -19,4 +19,13 @@ describe('Home', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should render the weather map container', () => {
+    fixture.detectChanges();
+    const compiled = fixture.nativeElement as HTMLElement;
+    expect(compiled.querySelector('.weather-map')).toBeTruthy();
+    expect(compiled.querySelector('.weather-map')?.getAttribute('aria-label')).toBe(
+      'Weather map of Australia',
+    );
+  });
 });

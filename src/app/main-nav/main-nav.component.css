@@ -1,5 +1,5 @@
 .sidenav-container {
-  height: 100%;
+  height: 100vh;
 }
 
 .sidenav {
@@ -14,4 +14,21 @@
   position: sticky;
   top: 0;
   z-index: 1;
+}
+
+.page-content {
+  min-height: calc(100vh - 64px);
+}
+
+.sidenav .mat-mdc-nav-list {
+  padding-inline: 8px;
+}
+
+.sidenav .mat-mdc-nav-list .mat-mdc-list-item {
+  --mat-list-list-item-one-line-container-height: 40px;
+  margin-block: 3px;
+}
+
+a.active {
+  background-color: color-mix(in srgb, var(--mat-sys-primary) 12%, transparent);
 }
